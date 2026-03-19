@@ -1,0 +1,142 @@
+body{
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.navbar{
+    background-color: #000 !important;
+}
+
+.navbar-brand, .nav-link{
+    color: #fff !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.nav-link:hover{
+    color: #aaa !important;
+}
+
+.hero{
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+@keyframes easeInUp {
+    0%{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animated-title{
+    animation: easeInUp 2s ease-in-out;
+}
+
+h1{
+    font-size: 5rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.hero p{
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.about-section{
+    padding: 100px 0;
+}
+
+.about-img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    border-radius: 4px;
+}
+
+.about-bg{
+    height: auto;
+    background: linear-gradient(rgba(82, 82, 82, 0.7), rgba(100, 100, 100, 0.7)), url(https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    color: white;
+}
+
+.about{
+    align-items: center;
+}
+
+.para{
+    max-width: 50%;
+    position: relative;
+    transform: translate(50%);
+}
+
+.project-section{
+    padding: 100px 0;
+    background-color: #f2f2f2;
+}
+
+.card{
+    border: none;
+    border-top: 5px solid #000;
+    transform: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.contact-container{
+    color: #ffffff;
+    background-color: #000;
+    padding: 50px;
+    margin-top: 80px;
+    border-radius: 8px;
+}
+
+.form-control{
+    background-color: #f2f2f2;
+    border: 1px solid #aaa;
+    color: white;
+}
+
+.form-control:focus{
+    background-color: #222;
+    color: white;
+    border-color: #555;
+    box-shadow: none;
+}
+
+.btn-submit{
+    background-color: white;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    padding: 12px 30px;
+}
+
+.btn-submit:hover{
+    background-color: ;
+}

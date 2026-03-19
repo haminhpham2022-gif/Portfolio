@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">My Portfolio</a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="project.html">Projects</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="project" class="project-section">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Portfolio Projects</h2>
+            <div class="row g-4">
+                <div class="col mb-4">
+                    <div class="card">
+                        <div class="card h-100 p-4 shadow-sm">
+                            <h4 class="fw-bold">Lorem ipsum dolor sit amet.</h4>
+                            <p class="text-muted">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui, quas?</p>
+                            <a type="button" class="btn btn btn-outline btn-dark" href="#">Check Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col mb-4">
+                    <div class="card">
+                        <div class="card h-100 p-4 shadow-sm">
+                            <h4 class="fw-bold">Lorem ipsum dolor sit amet.</h4>
+                            <p class="text-muted">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui, quas?</p>
+                            <a type="button" class="btn btn btn-outline btn-dark" href="#">Check Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col mb-4">
+                    <div class="card">
+                        <div class="card h-100 p-4 shadow-sm">
+                            <h4 class="fw-bold">Lorem ipsum dolor sit amet.</h4>
+                            <p class="text-muted">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Qui, quas?</p>
+                            <a type="button" class="btn btn btn-outline btn-dark" href="#">Check Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-md-8">
+                        <h2 class="fw-bold mb-4">Contact Me</h2>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label>Name:</label><br>
+                                    <input type="text" class="form-control" placeholder="Name" required>
+                                    <label>Email:</label><br>
+                                    <input type="email" class="form-control" placeholder="E-mail" required>
+                                </div>
+                                <div class="col-12">
+                                    <label>Message:</label><br>
+                                    <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-submit w-100 btn-light">SEND MESSAGE</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
